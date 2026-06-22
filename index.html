@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O/SOLAR | Premium Solar & Security Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#0D0D0D',
+                        brandCard: '#161616',
+                        brandYellow: '#FFD700',
+                        brandGold: '#DAA520',
+                        brandGray: '#A0A0A0'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0D0D;
+            color: #FFFFFF;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0D0D0D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #262626;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FFD700;
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Header / Navigation -->
+    <header class="border-b border-neutral-800 bg-brandDark/90 backdrop-blur-md sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-black tracking-wider text-white">O<span class="text-brandYellow">/</span>SOLAR</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide">
+                <a href="#services" class="text-brandGray hover:text-brandYellow transition">SERVICES</a>
+                <a href="#calculator" class="text-brandGray hover:text-brandYellow transition">SYSTEM SIZER</a>
+                <a href="#process" class="text-brandGray hover:text-brandYellow transition">OUR PROCESS</a>
+                <a href="#contact" class="text-brandGray hover:text-brandYellow transition">GET QUOTE</a>
+            </nav>
+            <div>
+                <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 text-xs font-bold tracking-widest text-brandDark bg-brandYellow hover:bg-brandGold transition-colors uppercase rounded-sm">
+                    Request Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[85vh] flex items-center justify-center py-20 px-4 overflow-hidden border-b border-neutral-800">
+        <!-- Grid overlay pattern -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f1f1f_1px,transparent_1px),linear-gradient(to_bottom,#1f1f1f_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-30"></div>
+        
+        <div class="relative max-w-5xl mx-auto text-center z-10">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wider bg-brandYellow/10 text-brandYellow border border-brandYellow/20 uppercase mb-6">
+                Premium Renewable Energy & Surveillance
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight leading-none mb-6">
+                O<span class="text-brandYellow">/</span>SOLAR
+            </h1>
+            <p class="text-xl md:text-2xl font-medium text-brandGold italic max-w-3xl mx-auto mb-8 tracking-wide">
+                "Let there be light, and there was light."
+            </p>
+            <p class="text-base md:text-lg text-brandGray max-w-2xl mx-auto mb-10 leading-relaxed">
+                Industrial-grade hybrid inverter setups, high-capacity lithium storage banks, and elite CCTV surveillance protection engineered for absolute reliability.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#calculator" class="w-full sm:w-auto px-8 py-4 text-sm font-bold tracking-wider uppercase bg-brandYellow text-brandDark hover:bg-brandGold transition rounded-sm shadow-lg shadow-brandYellow/10">
+                    Size Your System
+                </a>
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 text-sm font-bold tracking-wider uppercase border border-neutral-700 hover:border-brandYellow text-white hover:text-brandYellow transition rounded-sm">
+                    Explore Solutions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-xs font-bold tracking-widest text-brandYellow uppercase mb-3">Core Infrastructure</h2>
+            <p class="text-3xl md:text-4xl font-bold tracking-tight text-white">Engineering Failure Out Of The Equation</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-brandCard border border-neutral-800 p-8 rounded-sm hover:border-brandGold/40 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-brandYellow/10 border border-brandYellow/30 flex items-center justify-center text-brandYellow mb-6 rounded-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707M16.243 17.657l.707.707M6.343 6.344l.707-.707M12 5a7 7 0 100 14 7 7 0 000-14z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Hybrid Inverter Setups</h3>
+                    <p class="text-sm text-brandGray leading-relaxed">
+                        Custom engineered single-phase and three-phase hybrid inverter arrays (including industry-leading Deye and SRNE integration) configured for seamless, zero-latency transfers.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-800/60 text-xs font-semibold text-brandGold tracking-wider uppercase">Tier-1 Components Only</div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-brandCard border border-neutral-800 p-8 rounded-sm hover:border-brandGold/40 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-brandYellow/10 border border-brandYellow/30 flex items-center justify-center text-brandYellow mb-6 rounded-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 5h10a2 2 0 012 2v10a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Lithium Energy Storage</h3>
+                    <p class="text-sm text-brandGray leading-relaxed">
+                        High-capacity, intelligent lithium banks (featuring customized Luxwat or Nexus storage configurations) optimized with specialized BMS tuning to guarantee maximal life cycles.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-800/60 text-xs font-semibold text-brandGold tracking-wider uppercase">Smart BMS Optimization</div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-brandCard border border-neutral-800 p-8 rounded-sm hover:border-brandGold/40 transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-brandYellow/10 border border-brandYellow/30 flex items-center justify-center text-brandYellow mb-6 rounded-sm">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Surveillance & Security</h3>
+                    <p class="text-sm text-brandGray leading-relaxed">
+                        High-definition commercial and residential CCTV arrays, smart matrix configurations, and absolute remote monitoring safeguards configured for perpetual protection.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-neutral-800/60 text-xs font-semibold text-brandGold tracking-wider uppercase">24/7 Remote Monitoring ready</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive System Sizer Section -->
+    <section id="calculator" class="py-24 border-t border-neutral-800 bg-neutral-950/40">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-bold tracking-widest text-brandYellow uppercase mb-3">Interactive Estimator</h2>
+                <p class="text-3xl font-bold text-white">Smart Load & Inverter Sizer</p>
+                <p class="text-sm text-brandGray mt-2">Adjust your anticipated concurrent appliances to calculate absolute configuration parameters.</p>
+            </div>
+
+            <div class="bg-brandCard border border-neutral-800 p-6 sm:p-8 rounded-sm shadow-xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Sliders Side -->
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-2">
+                                <label for="ac" class="text-white">Air Conditioners (Inverter/Standard)</label>
+                                <span id="acVal" class="text-brandYellow font-bold">0</span>
+                            </div>
+                            <input type="range" id="ac" min="0" max="4" value="0" step="1" class="w-full accent-brandYellow bg-neutral-800 h-1.5 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-2">
+                                <label for="fridge" class="text-white">Refrigerators & Freezers</label>
+                                <span id="fridgeVal" class="text-brandYellow font-bold">1</span>
+                            </div>
+                            <input type="range" id="fridge" min="0" max="3" value="1" step="1" class="w-full accent-brandYellow bg-neutral-800 h-1.5 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-2">
+                                <label for="fans" class="text-white">Fans & Lighting Systems</label>
+                                <span id="fansVal" class="text-brandYellow font-bold">5</span>
+                            </div>
+                            <input type="range" id="fans" min="0" max="20" value="5" step="1" class="w-full accent-brandYellow bg-neutral-800 h-1.5 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-2">
+                                <label for="entertainment" class="text-white">Smart TVs, Laptops & Electronics</label>
+                                <span id="entertainmentVal" class="text-brandYellow font-bold">2</span>
+                            </div>
+                            <input type="range" id="entertainment" min="0" max="8" value="2" step="1" class="w-full accent-brandYellow bg-neutral-800 h-1.5 rounded-lg appearance-none cursor-pointer">
+                        </div>
+
+                        <div class="flex items-center justify-between p-3 bg-neutral-900 border border-neutral-800 rounded-sm">
+                            <div class="flex flex-col">
+                                <span class="text-sm font-medium text-white">Include CCTV Security Array</span>
+                                <span class="text-xs text-brandGray">Continuous continuous load draw</span>
+                            </div>
+                            <input type="checkbox" id="cctv" checked class="w-4 h-4 text-brandYellow accent-brandYellow rounded bg-neutral-800 border-neutral-700">
+                        </div>
+                    </div>
+
+                    <!-- Metrics Side -->
+                    <div class="bg-neutral-900/90 border border-neutral-800 p-6 rounded-sm flex flex-col justify-between">
+                        <div class="space-y-6">
+                            <div>
+                                <span class="text-xs tracking-wider uppercase text-brandGray font-medium">Estimated Total Peak Load</span>
+                                <div class="text-4xl font-extrabold text-white mt-1"><span id="totalLoad">0.85</span> <span class="text-xl text-brandGold font-bold">kW</span></div>
+                            </div>
+
+                            <div>
+                                <span class="text-xs tracking-wider uppercase text-brandGray font-medium">Recommended Inverter Capacity</span>
+                                <div class="text-2xl font-bold text-brandYellow mt-1" id="recInverter">2.0 KW System</div>
+                            </div>
+
+                            <div>
+                                <span class="text-xs tracking-wider uppercase text-brandGray font-medium">Suggested Minimum Storage Bank</span>
+                                <div class="text-2xl font-bold text-white mt-1" id="recBattery">5.0 kWh Lithium</div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8">
+                            <a href="#contact" class="w-full inline-flex items-center justify-center px-4 py-3 text-xs font-bold tracking-widest text-brandDark bg-brandYellow hover:bg-brandGold transition-colors uppercase rounded-sm">
+                                Lock In System Design
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section id="process" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-neutral-800">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-xs font-bold tracking-widest text-brandYellow uppercase mb-3">Deployment Protocol</h2>
+            <p class="text-3xl font-bold text-white">The O/SOLAR Standards Workflow</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="relative">
+                <div class="text-xs font-bold text-brandGold tracking-wider mb-2 uppercase">Phase 01</div>
+                <h4 class="text-lg font-bold text-white mb-2">Load Assessment</h4>
+                <p class="text-sm text-brandGray leading-relaxed">Deep analysis of operational power profile metrics, surge ratings, and essential structural safety safeguards.</p>
+            </div>
+            <div class="relative">
+                <div class="text-xs font-bold text-brandGold tracking-wider mb-2 uppercase">Phase 02</div>
+                <h4 class="text-lg font-bold text-white mb-2">Itemized Engineering</h4>
+                <p class="text-sm text-brandGray leading-relaxed">Generation of clear structural layouts and technical blueprints mapped strictly to system parameters.</p>
+            </div>
+            <div class="relative">
+                <div class="text-xs font-bold text-brandGold tracking-wider mb-2 uppercase">Phase 03</div>
+                <h4 class="text-lg font-bold text-white mb-2">Precision Deployment</h4>
+                <p class="text-sm text-brandGray leading-relaxed">Physical layout construction, premium surge stabilizer array integration, and robust line balancing optimization.</p>
+            </div>
+            <div class="relative">
+                <div class="text-xs font-bold text-brandGold tracking-wider mb-2 uppercase">Phase 04</div>
+                <h4 class="text-lg font-bold text-white mb-2">Handover Document</h4>
+                <p class="text-sm text-brandGray leading-relaxed">Execution of rigorous structural load trials followed immediately by a transparent business Purchase Receipt.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Lead Form Section -->
+    <section id="contact" class="py-24 border-t border-neutral-800 bg-brandCard">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-xs font-bold tracking-widest text-brandYellow uppercase mb-3">Initiate Integration</h2>
+                <p class="text-3xl font-bold text-white">Request Itemized Purchase Estimate</p>
+                <p class="text-sm text-brandGray mt-2">Submit your load criteria below to secure an engineered site evaluation layout.</p>
+            </div>
+
+            <form class="space-y-6" onsubmit="event.preventDefault(); alert('Engineering request logged successfully!');">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-semibold tracking-wider text-brandGray uppercase mb-2">Client Full Name</label>
+                        <input type="text" required class="w-full bg-neutral-900 border border-neutral-800 focus:border-brandYellow text-white text-sm px-4 py-3 rounded-sm outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold tracking-wider text-brandGray uppercase mb-2">Phone Number</label>
+                        <input type="tel" required class="w-full bg-neutral-900 border border-neutral-800 focus:border-brandYellow text-white text-sm px-4 py-3 rounded-sm outline-none transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold tracking-wider text-brandGray uppercase mb-2">Site Structural Location</label>
+                    <input type="text" required class="w-full bg-neutral-900 border border-neutral-800 focus:border-brandYellow text-white text-sm px-4 py-3 rounded-sm outline-none transition" placeholder="City / State">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold tracking-wider text-brandGray uppercase mb-2">Additional Load Specifications or Notes</label>
+                    <textarea rows="4" class="w-full bg-neutral-900 border border-neutral-800 focus:border-brandYellow text-white text-sm px-4 py-3 rounded-sm outline-none transition" placeholder="List any heavy equipment (pumps, transformers) or premium layout preferences..."></textarea>
+                </div>
+                <div>
+                    <button type="submit" class="w-full py-4 text-xs font-bold tracking-widest text-brandDark bg-brandYellow hover:bg-brandGold transition-colors uppercase rounded-sm">
+                        Submit Procurement Request
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brandDark border-t border-neutral-900 py-12 text-center sm:text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div>
+                <span class="text-xl font-black tracking-wider text-white">O<span class="text-brandYellow">/</span>SOLAR</span>
+                <p class="text-xs text-brandGold italic mt-1 font-medium">"Let there be light and there was light"</p>
+            </div>
+            <div class="text-xs text-brandGray tracking-wide">
+                &copy; 2026 O/SOLAR Infrastructure Solutions. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive System Calculator Logic -->
+    <script>
+        const acInput = document.getElementById('ac');
+        const fridgeInput = document.getElementById('fridge');
+        const fansInput = document.getElementById('fans');
+        const entInput = document.getElementById('entertainment');
+        const cctvInput = document.getElementById('cctv');
+
+        const acVal = document.getElementById('acVal');
+        const fridgeVal = document.getElementById('fridgeVal');
+        const fansVal = document.getElementById('fansVal');
+        const entVal = document.getElementById('entertainmentVal');
+
+        const totalLoadEl = document.getElementById('totalLoad');
+        const recInverterEl = document.getElementById('recInverter');
+        const recBatteryEl = document.getElementById('recBattery');
+
+        function calculateLoad() {
+            // Read values
+            const acCount = parseInt(acInput.value);
+            const fridgeCount = parseInt(fridgeInput.value);
+            const fansCount = parseInt(fansInput.value);
+            const entCount = parseInt(entInput.value);
+            const includeCCTV = cctvInput.checked;
+
+            // Display values
+            acVal.textContent = acCount;
+            fridgeVal.textContent = fridgeCount;
+            fansVal.textContent = fansCount;
+            entVal.textContent = entCount;
+
+            // Wattage allocations
+            const acWatts = acCount * 1200;       // Running optimization for inverter AC units
+            const fridgeWatts = fridgeCount * 350; // Average operational draw
+            const fansWatts = fansCount * 60;     // Lighting + ceiling fan averages
+            const entWatts = entCount * 100;      // Smart screen arrays & terminal stations
+            const cctvWatts = includeCCTV ? 120 : 0;
+
+            const totalWatts = acWatts + fridgeWatts + fansWatts + entWatts + cctvWatts;
+            const totalKw = totalWatts / 1000;
+
+            // Output formatting
+            totalLoadEl.textContent = totalKw.toFixed(2);
+
+            // Engineering recommendations logic
+            if (totalKw === 0) {
+                recInverterEl.textContent = "0.0 KW System";
+                recBatteryEl.textContent = "0.0 kWh Capacity";
+            } else if (totalKw <= 1.2) {
+                recInverterEl.textContent = "2.0 KW Hybrid Inverter";
+                recBatteryEl.textContent = "2.5 kWh - 5.0 kWh Lithium Bank";
+            } else if (totalKw <= 3.5) {
+                recInverterEl.textContent = "5.0 KW Hybrid System";
+                recBatteryEl.textContent = "5.0 kWh - 10.0 kWh Lithium Bank";
+            } else if (totalKw <= 6.2) {
+                recInverterEl.textContent = "8.0 KW Industrial Array";
+                recBatteryEl.textContent = "10.0 kWh - 15.0 kWh High-Cycle Bank";
+            } else {
+                recInverterEl.textContent = "15.0 kVA - 30.0 kVA Multi-Cluster Setup";
+                recBatteryEl.textContent = "20.0 kWh+ Custom Scaled Infrastructure";
+            }
+        }
+
+        // Attach Event Listeners
+        [acInput, fridgeInput, fansInput, entInput, cctvInput].forEach(element => {
+            element.addEventListener('input', calculateLoad);
+            element.addEventListener('change', calculateLoad);
+        });
+
+        // Initialize parameters on load
+        calculateLoad();
+    </script>
+</body>
+</html>
